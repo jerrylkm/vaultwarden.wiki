@@ -122,7 +122,13 @@ Due to the QNAP's built-in HTTP(S) server, you cannot publish Vaultwarden on the
   This Helm chart is under active development and support.
 
 ## PaaS Hosting
-This section presents different options to host Vaultwarden **in the cloud** or using Platform as a Service providers. 
+This section presents different options to host Vaultwarden **in the cloud** or using Platform as a Service providers.
+
+### AWS EKS
+
+* https://medium.com/@sreafterhours/deploy-vaultwarden-to-amazon-eks-using-terraform-terragrunt-and-helm-69a0a7396625
+
+  Deploy Vaultwarden in Amazon EKS using Terraform and Infrastructure-as-Code.
 
 ### Sealos
 
