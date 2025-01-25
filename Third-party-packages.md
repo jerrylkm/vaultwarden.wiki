@@ -31,11 +31,13 @@ It offers prebuild packages for latest Ubuntu LTS and Debian stable.
 
 For installing Vaultwarden on DietPi just type `dietpi-software install 183` on the command line. More information about the installation process and first access to Vaultwarden on DietPi can be found at https://dietpi.com/docs/software/cloud/#vaultwarden
 
-## CentOS 8 / RHEL 8
+## CentOS 8 / RHEL 8 (deprecated)
 
 A hacky package that uses SQLite. It doesn't have the vault (yet), and still has the old name in visible places.
 
 https://github.com/alexpdp7/vaultwarden-rpm
+
+I am no longer maintaining this package, I use the EPEL 9 package now.
 
 ## Fedora (current release, x86_64)
 
