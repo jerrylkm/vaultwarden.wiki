@@ -1,7 +1,7 @@
 # Customize Vaultwarden CSS
 
 > [!IMPORTANT]
-> **This functionality is only available in v1.33.0 and later releases.
+> **This functionality is only available in v1.33.0 and later releases.**
 
 Since version v1.33.0 you can modify the CSS which Vaultwarden previously embedded in the web-vault.<br>
 This way it makes it more easier for users to tweak the style and layout or even hide items.
