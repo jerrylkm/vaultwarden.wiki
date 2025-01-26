@@ -81,8 +81,8 @@ app-user-layout bit-icon > svg,
 app-organization-layout bit-icon > svg {
   display: none !important;
 }
-app-user-layout bit-icon,
-app-organization-layout bit-icon {
+app-user-layout bit-icon::before,
+app-organization-layout bit-icon::before {
   display: block;
   content: "" !important;
   width: 200px !important;
