@@ -66,7 +66,7 @@ app-root img.new-logo-themed {
 auth-anon-layout > main > a > bit-icon > svg {
   display: none !important;
 }
-auth-anon-layout > main > a > bit-icon bit-icon::before {
+auth-anon-layout > main > a > bit-icon::before {
   display: block;
   content: "" !important;
   width: 175px !important;
