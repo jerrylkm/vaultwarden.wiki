@@ -62,7 +62,7 @@ app-root img.new-logo-themed {
 	content: url(../images/my-custom-login.logo.png) !important;
 }
 
-/* Use a custom top left logo global */
+/* Use a custom top left logo on login and locked screen page */
 auth-anon-layout > main > a > bit-icon > svg {
   display: none !important;
 }
