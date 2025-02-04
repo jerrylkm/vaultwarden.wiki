@@ -130,7 +130,7 @@ StartTLS:
   SMTP_USERNAME=apikey
   SMTP_PASSWORD=<full-api-key>
   SMTP_AUTH_MECHANISM="Login"
-  SMTP_FROM=<mail-address>
+  SMTP_FROM=user@domain.tld
 ```
 
 Full SSL:
@@ -141,7 +141,7 @@ Full SSL:
   SMTP_USERNAME=apikey
   SMTP_PASSWORD=<full-api-key>
   SMTP_AUTH_MECHANISM="Login"
-  SMTP_FROM=<mail-address>
+  SMTP_FROM=user@domain.tld
 ```
 
 ## Passwords with special characters
