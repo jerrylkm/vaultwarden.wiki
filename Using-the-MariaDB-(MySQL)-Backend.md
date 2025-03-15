@@ -51,7 +51,6 @@ mysql://dbuser:yourpassword@192.168.1.10:3306/vaultwarden
 ### Example using docker-compose
 
 ```yaml
-version: "3.7"
 services:
  vaultwarden-db:
   image: "mariadb" # or "mysql"
