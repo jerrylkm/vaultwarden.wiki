@@ -87,6 +87,7 @@ Make sure to set the `DOMAIN` environment variable (or `domain` in the config fi
 - Administration backend
   - [[Enabling admin page|Enabling-admin-page]]
   - [[Disable the admin token|Disable-admin-token]]
+  - [[Translating admin page|Translating admin page]]
 - [[SMTP configuration|SMTP-configuration]]
 - Notification
   - [[Enabling WebSocket notifications|Enabling-WebSocket-notifications]]
