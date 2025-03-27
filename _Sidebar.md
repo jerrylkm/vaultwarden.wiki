@@ -57,6 +57,7 @@
 
 ### Other
 1. [[Translating the email templates]]
+1. [[Translating admin page]]
 1. [[Customize Vaultwarden CSS]]
 
 ## Backup
