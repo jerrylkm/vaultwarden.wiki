@@ -17,7 +17,6 @@
 ## Reverse Proxy
 1. [[Proxy examples|Proxy-examples]]
 1. [[Using an alternate base dir (subdir/subpath)|Using-an-alternate-base-dir]]
-1. [[Logrotate example|Logrotate example]]
 
 ### HTTPS
 1. [[Enabling HTTPS|Enabling-HTTPS]]
@@ -51,7 +50,7 @@
 1. [[Changing the API request size limit|Changing-the-API-request-size-limit]]
 1. [[Changing the number of workers|Changing-the-number-of-workers]]
 
-### Customization
+## Customization
 1. [[Translating the email templates]]
 1. [[Translating admin page]]
 1. [[Customize Vaultwarden CSS]]
@@ -79,3 +78,4 @@
 1. [[Changing persistent data location|Changing-persistent-data-location]]
 1. [[Syncing users from LDAP|Syncing-users-from-LDAP]]
 1. [[Caddy 2.x with Cloudflare DNS]]
+1. [[Logrotate example|Logrotate example]]
