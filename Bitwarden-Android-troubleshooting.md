@@ -15,6 +15,8 @@ Bellow are some troubleshooting guides which should help finding the issues whic
 
 The first thing to do is ensure the client does not have a invalid cached JSON locally. This is loaded before the sync request is done, and might cause issues we can not solve server side.
 
+0. Ensure you have the latest version installed of the Android Client.<br>
+   You can see the released versions here: https://github.com/bitwarden/android/releases
 1. Logout from the mobile client
 2. Clear cache and data of the Bitwarden app
 3. Uninstall the Bitwarden app
