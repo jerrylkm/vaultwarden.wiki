@@ -123,3 +123,4 @@ This section contains an index of third-party backup examples. You should review
 * https://gitlab.com/1O/vaultwarden-backup
 * https://github.com/jjlin/vaultwarden-backup
 * https://github.com/jmqm/vaultwarden_backup
+* https://github.com/Guru-25/bitwarden-export
