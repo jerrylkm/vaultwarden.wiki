@@ -17,6 +17,7 @@ You can use customized templates by
 * German by @kennymc-c: https://github.com/kennymc-c/vaultwarden-lang-de
 * French by @YoanSimco: https://github.com/YoanSimco/vaultwarden-lang-fr
 * Polish by @kamilrogo: https://github.com/kamilrogo/vaultwarden-lang-pl
+* Simplified Chinese by @vlian5: https://github.com/vlian5/vaultwarden_zh_cn
 * Simplified Chinese by @wcjxixi: https://github.com/wcjxixi/vaultwarden-lang-zhcn
 * Simplified Chinese by @zituoguan: https://github.com/zituoguan/vaultwarden-lang-zh_CN
 * Simplified Chinese by @JinkaiNiu: https://github.com/JinkaiNiu/vaultwarden-zh-cn
