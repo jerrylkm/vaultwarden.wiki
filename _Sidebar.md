@@ -54,6 +54,7 @@
 1. [[Translating the email templates]]
 1. [[Translating admin page]]
 1. [[Customize Vaultwarden CSS]]
+1. [[Using custom website icons]]
 1. [[Disabling or overriding the Vault interface hosting|Disabling-or-overriding-the-Vault-interface-hosting]]
 
 ## Backup
