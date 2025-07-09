@@ -555,18 +555,6 @@ Copy the instructions above, except use the much simpler...
 </details>
 
 <details>
-<summary>Traefik v1 (docker-compose example)</summary><br/>
-
-```yaml
-labels:
-    - traefik.enable=true
-    - traefik.docker.network=traefik
-    - traefik.web.frontend.rule=Host:vaultwarden.example.tld
-    - traefik.web.port=80
-```
-</details>
-
-<details>
 <summary>Traefik v2 (docker-compose example by hwwilliams, gzfrozen)</summary><br/>
 
 #### Traefik v1 labels migrated to Traefik v2
