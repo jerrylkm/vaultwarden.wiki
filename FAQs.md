@@ -9,6 +9,12 @@ Besides that, the Vaultwarden project only uses the web vault provided by Bitwar
 
 This project does not host any public Vaultwarden instance and we don't endorse the use of any such site either. Cf. [#3233](https://github.com/dani-garcia/vaultwarden/discussions/3233#discussioncomment-4917141) [#4142](https://github.com/dani-garcia/vaultwarden/discussions/4142) [#4367](https://github.com/dani-garcia/vaultwarden/discussions/4367#discussioncomment-8529763)
 
+## When is the next release of Vaultwarden? Can you give an ETA?
+
+There is no release schedule for Vaultwarden. If the maintainers have time and think a new version is warranted then it could be released immediately but given that this is a project done by people in their spare time it could also take a couple of weeks if not months before the next release.
+
+If you "want early access to the newest features, enhancements, or bug fixes" you can always switch to using the `testing` image, which is always based upon the newest commit. Cf. [Which container image to use](https://github.com/dani-garcia/vaultwarden/wiki/Which-container-image-to-use)
+
 ## Can Vaultwarden connect to an Oracle MySQL V8.x database?
 It could happen that you get the following warning when trying to start Vaultwarden when using Oracle MySQL v8.x
 ```
