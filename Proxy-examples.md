@@ -30,7 +30,7 @@ If you prefer, you can also directly specify a value instead of substituting an 
 #                client_ip_headers X-Forwarded-For X-Real-IP
 #                # client_ip_headers CF-Connecting-IP X-Forwarded-For X-Real-IP
 #                # If using Cloudflare proxy, insert CF-Connecting-IP as first priority
-#                # since Cloudflare doesn’t prevent X-Forwarded-For spoofing.
+#                # since Cloudflare doesn't prevent X-Forwarded-For spoofing.
 #        }
 # }
 # (admin_redir) {
