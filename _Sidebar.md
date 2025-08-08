@@ -30,6 +30,7 @@
 1. [[Disable invitations|Disable-invitations]]
 1. [[Enabling WebSocket notifications|Enabling-WebSocket-notifications]]
 1. [[Enabling Mobile Client push notification|Enabling-Mobile-Client-push-notification]]
+1. [[Enabling SSO support using OpenId Connect|Enabling-SSO-support-using-OpenId-Connect]]
 1. [[Other configuration|Other-configuration]]
 
 ### Database
