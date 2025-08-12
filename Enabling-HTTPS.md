@@ -106,7 +106,7 @@ verify return:1
 Verify that there are 3 different depths (notice it starts at 0).
 A bit further in the output you should see the base64-encoded certificates from Let's Encrypt itself.
 
-#### Check OSCP validity
+#### Check OCSP validity
 
 Connecting a mobile app will fail with message `Chain validation failed` if OCSP Stapling isn't working properly.
 
