@@ -85,7 +85,7 @@ docker run --rm -it vaultwarden/server /vaultwarden hash --preset owasp
 
 ### Using `argon2`
 
-You can also use the `argon2` CLI available on most Linux Distro's.
+You can also use the `argon2` CLI available on most Linux Distros.
 
 ```bash
 # Using the Bitwarden defaults
