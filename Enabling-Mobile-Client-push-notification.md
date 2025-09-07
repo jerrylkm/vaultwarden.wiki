@@ -24,7 +24,7 @@ Since version `1.29.0` of Vaultwarden, you can activate Mobile Client push notif
 docker compose up -d vaultwarden
 ```
 
-4. Log out and log back in your Bitwarden mobile app so that the device re-registers its push token with the server.
+4. Log out and log back in to your Bitwarden clients so they can retrieve the push configuration from the server.
 
 > [!WARNING]
 > If you have already connected your Bitwarden app before [v1.30.2](https://github.com/dani-garcia/vaultwarden/releases/tag/1.30.2) push notifications **will not work** for your device (because the device token was never saved). You have to **clear the app data** of your mobile app (or **reinstall the app**) and connect your Vaultwarden account again to register the push token with [Bitwarden's Azure Notification Hub](https://contributing.bitwarden.com/architecture/deep-dives/push-notifications/mobile/#self-hosted-implementation).
