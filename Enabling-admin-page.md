@@ -131,7 +131,7 @@ WARNING: The m variable is not set. Defaulting to a blank string.
 
 **.env:**
 
-_Make sure you do not use single quotes in the `.env` file used by docker-compose._
+_Make sure you use single quotes in the `.env` file used by docker-compose._
 
 ```bash
 VAULTWARDEN_ADMIN_TOKEN='$argon2id$v=19$m=65540,t=3,p=4$MmeK.....'
