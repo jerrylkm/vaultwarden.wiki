@@ -80,7 +80,7 @@ services:
     container_name: vaultwarden
     restart: unless-stopped
     environment:
-      WEBSOCKET_ENABLED: "true"
+      ENABLE_WEBSOCKET: "true"
       SENDS_ALLOWED: "true"
       PASSWORD_ITERATIONS: 500000
       SIGNUPS_ALLOWED: "true"
