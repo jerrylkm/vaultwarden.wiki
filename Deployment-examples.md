@@ -5,7 +5,7 @@ This section documents different options to host Vaultwarden on your **own hardw
 
 ### Highly Available Vaultwarden Deployment with Ansible
 
-* https://github.com/sudoix/vaultwarden-ansible
+* https://github.com/InfraArtists/vaultwarden-ansible
 
 This Ansible deployment sets up a highly available Vaultwarden cluster using the following components:
 
