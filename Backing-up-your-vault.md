@@ -155,5 +155,5 @@ You can automate this via cron:
 cd ~/backups || exit
 find . -type f -name '*.zip' ! -mtime -1 -exec rm {} +
 ```
-> Always test restores. To restore, unzip the archive back into `/opt/vw-data`, replacing the previous data directory.
-```
+
+**Always test restores.** To restore, unzip the archive back into `/opt/vw-data`, replacing the previous data directory.
