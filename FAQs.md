@@ -9,6 +9,15 @@ Besides that, the Vaultwarden project only uses the web vault provided by Bitwar
 
 This project does not host any public Vaultwarden instance and we don't endorse the use of any such site either. Cf. [#3233](https://github.com/dani-garcia/vaultwarden/discussions/3233#discussioncomment-4917141) [#4142](https://github.com/dani-garcia/vaultwarden/discussions/4142) [#4367](https://github.com/dani-garcia/vaultwarden/discussions/4367#discussioncomment-8529763)
 
+## I have an issue with a Bitwarden client where do i need to report this?
+
+If you are using Vaultwarden as your server with any official Bitwarden client, you won't be able to report this at Bitwarden as they will close that issue the moment they see your using Vaultwarden, and they are right to do so.
+
+To determine if the issue is server-side or client side please read the following wiki page to help both Vaultwarden and Bitwarden on determining the issue and where and how to report it.
+
+https://github.com/dani-garcia/vaultwarden/wiki/Bitwarden-clients-troubleshooting
+
+
 ## When is the next release of Vaultwarden? Can you give an ETA?
 
 There is no release schedule for Vaultwarden. If the maintainers have time and think a new version is warranted then it could be released immediately but given that this is a project done by people in their spare time it could also take a couple of weeks if not months before the next release.
