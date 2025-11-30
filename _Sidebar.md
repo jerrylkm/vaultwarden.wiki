@@ -6,6 +6,7 @@
 ### Troubleshooting
 1. [[Logging|Logging]]
 1. [[Bitwarden Android troubleshooting|Bitwarden-Android-troubleshooting]]
+1. [[Bitwarden clients troubleshooting|Bitwarden-clients-troubleshooting]]
 
 ## Container Image Usage
 1. [[Which container image to use|Which-Container-image-to-use]]
