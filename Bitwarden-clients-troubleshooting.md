@@ -29,3 +29,7 @@ To not create a flood of issues, it is better to start a [Discussion](https://gi
 Might be useful to add some tips and tricks here on how to troubleshoot some clients.
 
 We already have an [Android Client](https://github.com/dani-garcia/vaultwarden/wiki/Bitwarden-Android-troubleshooting) page, other clients might follow.
+
+Also, recent Bitwarden Mobile clients have a feature called Flight Recording, which is to help troubleshoot issues. This is also beneficial for Vaultwarden, as it might help show what the client was expecting, but didn't received.
+
+To read more about this feature, look at the Bitwarden documentation here: https://bitwarden.com/help/flight-recorder/
