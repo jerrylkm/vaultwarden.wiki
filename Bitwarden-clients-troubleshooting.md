@@ -23,3 +23,9 @@ If you are not able to reproduce this with Bitwarden Cloud, and the Vaultwarden 
 
 To not create a flood of issues, it is better to start a [Discussion](https://github.com/dani-garcia/vaultwarden/discussions/categories/bitwarden-clients-q-a) first, and once determined it might be a Vaultwarden issue, we can either convert the discussion to an issue, or might ask to create a new issue with all the needed steps and details to reproduce this. This helps both users and developers.
 
+
+## Tips and Tricks to test clients
+
+Might be useful to add some tips and tricks here on how to troubleshoot some clients.
+
+We already have an [Android Client](https://github.com/dani-garcia/vaultwarden/wiki/Bitwarden-Android-troubleshooting) page, other clients might follow.
