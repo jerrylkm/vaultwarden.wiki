@@ -1,13 +1,3 @@
-> [!IMPORTANT]
-> ‼️ ‼️ ‼️ <br>
-> SSO is currently only available in the `:testing` tagged images!<br>
-> The current stable `v1.34.3` **does not** contain the SSO feature.<br>
-> ‼️ ‼️ ‼️
-
-<br>
-
-# SSO using OpenId Connect
-
 To use an external source of authentication your SSO will need to support OpenID Connect :
 
 - An OpenID Connect Discovery endpoint should be available
