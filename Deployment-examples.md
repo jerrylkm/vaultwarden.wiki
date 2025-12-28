@@ -41,7 +41,7 @@ This Ansible deployment sets up a highly available Vaultwarden cluster using the
   A walkthrough guide for securing access to Vaultwarden with Tailscale and Caddy. All services are containerized and managed with Docker Compose, hosted on a Raspberry Pi.
 
 
-* https://github.com/AlphanAksoyoglu/vaultwarden-rpi/
+* https://github.com/Alphan-Aksoyoglu/vaultwarden-rpi/
 
   A docker-compose based, modular, self-hosted Vaultwarden deployment.
 
