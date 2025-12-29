@@ -109,9 +109,9 @@ Server configuration, nothing specific just set:
 
 ### Testing
 
-If you want to run a testing instance of Keycloak the Playwright [docker-compose](playwright/docker-compose.yml) can be used.
+If you want to run a testing instance of Keycloak the Playwright [docker-compose](https://github.com/dani-garcia/vaultwarden/blob/main/playwright/docker-compose.yml) can be used.
 \
-More details on how to use it in [README.md](playwright/README.md#openid-connect-test-setup).
+More details on how to use it in [README.md](https://github.com/dani-garcia/vaultwarden/blob/main/playwright/README.md#openid-connect-test-setup).
 
 ## Auth0
 
