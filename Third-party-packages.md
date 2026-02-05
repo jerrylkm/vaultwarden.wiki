@@ -22,8 +22,7 @@ Available in the [official repositories](https://archlinux.org/packages/extra/x8
 A docker based toolchain can be used to build debian packages: https://github.com/greizgh/vaultwarden-debian
 It bundles the server and the web vault.
 
-Debian source with pure compilation toolchain (no docker): https://github.com/dionysius/vaultwarden-deb and https://github.com/dionysius/vaultwarden-web-vault-deb
-It offers prebuild packages for latest Ubuntu LTS and Debian stable.
+Debian source with pure compilation toolchain (no docker): https://github.com/dionysius/vaultwarden-deb. Prebuilt packages and apt repository for several distributions and architectures available.
 
 ## DietPi (Highly optimised minimal Debian OS)
 
