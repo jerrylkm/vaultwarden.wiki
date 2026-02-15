@@ -95,10 +95,7 @@ bit-nav-logo {
 
 /* --- Dashboard Sidebar --- */
 app-user-layout bit-nav-logo bit-icon::before { background-image: $logo-default !important; }
-
-app-organization-layout bit-nav-logo bit-icon::before {
-  background-image: $logo-admin !important;
-}
+app-organization-layout bit-nav-logo bit-icon::before { background-image: $logo-admin !important; }
 
 /* --- Sidebar Layout & Logic --- */
 #bit-side-nav {
