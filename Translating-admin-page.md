@@ -18,6 +18,7 @@ You can use customized templates by
 * Simplified Chinese by @zituoguan: https://github.com/zituoguan/vaultwarden-lang-zh_CN
 * Simplified Chinese by @JinkaiNiu: https://github.com/JinkaiNiu/vaultwarden-zh-cn
 * Russian by @marat2509: https://github.com/marat2509/vaultwarden-lang-ru
+* Italian by @rizlas: https://github.com/rizlas/vaultwarden-lang-it
 
 > [!WARNING]
 > Translations are provided as is by community members and we have not tested them. So use them at your own risk. If there has been a breaking change (e.g. caused by a new release of Vaultwarden) inform the maintainer and/or make a note here.
