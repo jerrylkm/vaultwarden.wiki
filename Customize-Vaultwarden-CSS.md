@@ -45,9 +45,12 @@ $sidebar-width: 15rem; /* Set this to match your logo width if needed */
 
 /* --- Hiding 2FA Providers --- */
 /* 0: Authenticator App, 1: Email, 2: Duo, 3: YubiKey OTP, 7: FIDO2 WebAuthn */
-.providers-2fa-0, .providers-2fa-1, .providers-2fa-2, .providers-2fa-3, .providers-2fa-7 {
+/*
+ .providers-2fa-0, .providers-2fa-1, .providers-2fa-2, .providers-2fa-3, .providers-2fa-7 {
   @include hide-element;
 }
+*/
+
 
 /* --- Loading Screen --- */
 app-root img.new-logo-themed { content: $logo-default !important; }
