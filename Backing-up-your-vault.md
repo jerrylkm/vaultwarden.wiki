@@ -124,6 +124,7 @@ This section contains an index of third-party backup examples. You should review
 * https://github.com/jjlin/vaultwarden-backup
 * https://github.com/jmqm/vaultwarden_backup
 * https://github.com/Guru-25/bitwarden-export
+* https://github.com/dockers-x/rclone-backup
 
 
 ## Docker-Based Automated Backups (Example)
