@@ -57,7 +57,7 @@ app-root img.new-logo-themed { content: $logo-default !important; }
 
 /* --- Login Screen --- */
 auth-anon-layout bit-landing-header {
-  bit-icon {
+  bit-svg {
     /* Hide original SVG */
     > svg { @include hide-element; }
 
@@ -81,7 +81,7 @@ bit-nav-logo {
   */
   /* > div { padding-right: 2px !important; } */
 
-  bit-icon {
+  bit-svg {
     > svg { @include hide-element; }
 
     &::before {
@@ -97,8 +97,8 @@ bit-nav-logo {
 }
 
 /* --- Dashboard Sidebar --- */
-app-user-layout bit-nav-logo bit-icon::before { background-image: $logo-default !important; }
-app-organization-layout bit-nav-logo bit-icon::before { background-image: $logo-admin !important; }
+app-user-layout bit-nav-logo bit-svg::before { background-image: $logo-default !important; }
+app-organization-layout bit-nav-logo bit-svg::before { background-image: $logo-admin !important; }
 
 /* --- Sidebar Layout & Logic --- */
 #bit-side-nav {
@@ -113,12 +113,12 @@ app-organization-layout bit-nav-logo bit-icon::before { background-image: $logo-
     so it doesn't look broken or clipped.
   */
   &[style*="4.5rem"] {
-    bit-nav-logo bit-icon::before { display: none !important; }
+    bit-nav-logo bit-svg::before { display: none !important; }
     /*
       Optional: Show original icon again when minimized? 
       Remove the comment below to enable:
     */
-    /* bit-nav-logo bit-icon > svg { display: block !important; } */
+    /* bit-nav-logo bit-svg > svg { display: block !important; } */
   }
 }
 ```
