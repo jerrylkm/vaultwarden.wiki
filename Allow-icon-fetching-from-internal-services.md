@@ -1,4 +1,4 @@
-# Allowing Vaultwarden to Fetch Icons from Internal Services
+# Allow icon fetching from internal services
 
 This configuration applies to self-hosted environments where Vaultwarden needs to fetch icons from services hosted on internal/private networks, for example:
 
