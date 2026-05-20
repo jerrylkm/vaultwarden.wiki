@@ -20,7 +20,7 @@ Vaultwarden implements the Bitwarden APIs required for most functionality, inclu
 * [File attachments](https://bitwarden.com/help/attachments/)
 * [Folders](https://bitwarden.com/help/folders/)
 * [Favorites](https://bitwarden.com/help/favorites/)
-* [Website icons](https://bitwarden.com/help/website-icons/)
+* [Website icons](https://bitwarden.com/help/website-icons/) (requires [[configuration|Allow-icon-fetching-from-internal-services]] for internal/private service's)
 * [Bitwarden Authenticator (TOTP)](https://bitwarden.com/help/authenticator-keys/)
 * [Bitwarden Send](https://bitwarden.com/help/about-send/)
 * [Emergency Access](https://bitwarden.com/help/emergency-access/)
