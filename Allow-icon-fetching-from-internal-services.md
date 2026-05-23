@@ -19,14 +19,6 @@ Set the following environment variable:
 HTTP_REQUEST_BLOCK_NON_GLOBAL_IPS=false
 ```
 
-Depending on the Vaultwarden version, you may also need to set:
-
-```env
-ICON_BLACKLIST_NON_GLOBAL_IPS=false
-```
-
-However, `ICON_BLACKLIST_NON_GLOBAL_IPS` is deprecated and newer versions use `HTTP_REQUEST_BLOCK_NON_GLOBAL_IPS`.
-
 Then restart/redeploy Vaultwarden.
 
 ## TrueNAS SCALE Important Note
